@@ -580,9 +580,9 @@ svg.medal.none { --mfill: rgba(255, 255, 255, 0.08); opacity: .55; }
 .coach-line { font: 600 19px/1.25 var(--f-display); letter-spacing: .06em; text-transform: uppercase; text-align: center; color: var(--text);
   text-shadow: 0 2px 10px rgba(0, 0, 0, 0.7); max-width: min(560px, 90vw); }
 .coach-line:empty { display: none; }
-.coach-skip { pointer-events: auto; padding: 7px 16px; border-radius: 16px; font: 600 12px/1 var(--f-display); letter-spacing: .2em; text-transform: uppercase;
-  color: var(--muted); background: rgba(9, 14, 23, 0.5); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.14); cursor: pointer; }
-.coach-skip:hover { color: var(--text); }
+.coach-skip { pointer-events: auto; padding: 10px 26px; border-radius: 20px; font: 700 14px/1 var(--f-display); letter-spacing: .2em; text-transform: uppercase;
+  color: #0b1018; background: #fff; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45); cursor: pointer; }
+.coach-skip:hover { background: #e6ebf2; }
 /* touch: no key panel; the line sits in the middle of the screen and the controls to use pulse */
 body.touch .coach { bottom: auto; top: calc(var(--safe-t) + 120px); }
 body.touch .coach-keys { display: none; }
@@ -12226,7 +12226,15 @@ body.touch .seg button { padding: 10px 14px; }
   };
 
   G.mainAct = function (a) {
-    if (a === 'play') G.toTracks();
+    if (a === 'play' && G.firstPlay) {
+      // first visit on the own website: Play goes straight into a race on the easiest track, with the tutorial
+      G.firstPlay = false;
+      G.mode = 'normal';
+      G.rival = null;
+      G.save.trackIdx = 0;
+      G.save.carIdx = 0;
+      G.startRace(true);
+    } else if (a === 'play') G.toTracks();
     else if (a === 'daily') G.toDaily();
     else if (a === 'ranks') G.toRanks();
     else if (a === 'garage') G.toGarage(false);
@@ -14696,7 +14704,8 @@ body.touch .seg button { padding: 10px 14px; }
   };
 
   // On a web portal or the own website nobody types a name first: the portal account name (or "Driver")
-  // is used, and a new player lands straight in a race on the easiest track. On the website a sign-in from
+  // is used. On a portal a new player lands straight in a race on the easiest track; on the own website
+  // they start on the main menu, and Play takes them into that first race (G.firstPlay). On the website a sign-in from
   // an earlier visit comes back first, with the account's times and cars.
   G.afterBootPortal = async function () {
     const paid = DR.Shop.returned; // back from the payment page
@@ -14712,6 +14721,10 @@ body.touch .seg button { padding: 10px 14px; }
     // nobody who has bought a car is new here, even without a time yet
     const fresh = !Object.keys(G.save.records).length && !DR.Shop.ownsAny();
     if (!fresh) return G.enterTitle();
+    if (DR.Platform.web) {
+      G.firstPlay = true;
+      return G.enterTitle();
+    }
     G.mode = 'normal';
     G.rival = null;
     G.save.trackIdx = 0;
