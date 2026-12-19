@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<script>window.DR_PLATFORM = "web"; window.DR_ADS = {"client": "ca-pub-1158056038431632", "everyRaces": 3, "minGapSec": 150, "test": true}; window.DR_SHOP = {"items": {"formula": {"prices": [["CHF", 4], ["EUR", 4], ["USD", 5], ["GBP", 4], ["CAD", 7], ["AUD", 7], ["SEK", 45], ["NOK", 50], ["DKK", 30], ["PLN", 18], ["CZK", 100]]}}};</script>
+<script>window.DR_PLATFORM = "web"; window.DR_ADS = {"client": "ca-pub-1158056038431632", "everyRaces": 3, "minGapSec": 150, "test": true}; window.DR_ONLINE = {"apiKey": "AIzaSyA-lAVd9D03u0VKrZ9AL38rLfvvNQO-5JU", "authDomain": "drift-rival.firebaseapp.com", "projectId": "drift-rival", "appId": "1:332982433318:web:e17d14634923716f3558e7"}; window.DR_SHOP = {"items": {"formula": {"prices": [["USD", 5]], "link": "https://buy.stripe.com/test_eVq9AL2Y7bGQ4xQ3969ws02"}}, "owned": true, "terms": true, "open": true, "test": true, "contact": ""};</script>
 <link rel="canonical" href="https://driftrival.com/">
 <meta name="theme-color" content="#05080d">
 <link rel="icon" href="favicon.png" type="image/png">
@@ -20,6 +20,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "DriftRival", "url": "https://driftrival.com/", "description": "Free 3D drift racing in your browser: nine tracks, twelve cars to unlock, ghost duels and a daily challenge. Plays on PC, phone and tablet, no download.", "image": "https://driftrival.com/og-image.jpg", "genre": ["Racing", "Drifting"], "gamePlatform": ["Web browser", "PC", "Mobile"], "applicationCategory": "Game", "operatingSystem": "Any", "playMode": "SinglePlayer", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
 <meta name="google-adsense-account" content="ca-pub-1158056038431632">
+<link rel="preconnect" href="https://www.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://firestore.googleapis.com">
 <title>DriftRival – Free 3D Drift Racing Game in Your Browser</title>
 <meta name="description" content="Free 3D drift racing in your browser: nine tracks, twelve cars to unlock, ghost duels and a daily challenge. Plays on PC, phone and tablet, no download.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -838,7 +840,7 @@ body.touch .seg button { padding: 10px 14px; }
 
 </head>
 <body>
-<noscript><p style="color:#fff;font:16px sans-serif;padding:24px">DriftRival needs JavaScript. <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></p></noscript>
+<noscript><p style="color:#fff;font:16px sans-serif;padding:24px">DriftRival needs JavaScript. <a href="datenschutz.html">Datenschutz</a></p></noscript>
 <canvas id="gl" aria-label="Game view"></canvas>
 <div id="shade" aria-hidden="true"></div>
 <div id="speedfx" aria-hidden="true"></div>
@@ -884,7 +886,7 @@ body.touch .seg button { padding: 10px 14px; }
       </nav>
     </div>
     <button type="button" class="driver-chip off" id="driverChip" aria-label="Driver and sign-in"><i class="dc-dot" aria-hidden="true"></i><span class="dc-label" id="dcLabel">This device</span><b id="dcName"></b></button>
-    <nav class="legal" aria-label="Legal"><a href="impressum.html" target="_blank" rel="noopener">Impressum</a><a href="datenschutz.html" target="_blank" rel="noopener">Datenschutz</a><a href="agb.html" target="_blank" rel="noopener" class="terms" hidden>Kaufbedingungen</a><a href="#" class="consent" hidden>Cookie-Einstellungen</a></nav>
+    <nav class="legal" aria-label="Legal"><a href="datenschutz.html" target="_blank" rel="noopener">Datenschutz</a><a href="agb.html" target="_blank" rel="noopener" class="terms" hidden>Kaufbedingungen</a><a href="#" class="consent" hidden>Cookie-Einstellungen</a></nav>
     <footer class="hintbar"></footer>
   </section>
 
@@ -14764,7 +14766,8 @@ body.touch .seg button { padding: 10px 14px; }
   // ---------------------------------------------------------------- the price, in the currency of the player's country
   // The prices come from site.json and are the same fixed prices as on Stripe. Stripe's page picks the currency by
   // the buyer's country. The game knows the country from the time zone of the device, so nothing is looked up online.
-  // Where a currency has no price of its own, the game shows the first one and Stripe converts it.
+  // Where a currency has no price of its own, the game shows the first one and Stripe converts it. With a single
+  // price in site.json everybody sees that one.
   // Time zones with a / at the end stand for all that begin like this.
   const ZONES = {
     CHF: 'Europe/Zurich Europe/Vaduz',
