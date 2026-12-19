@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<script>window.DR_PLATFORM = "web"; window.DR_ADS = {"client": "ca-pub-1158056038431632", "everyRaces": 3, "minGapSec": 150, "test": true}; window.DR_ONLINE = {"apiKey": "AIzaSyA-lAVd9D03u0VKrZ9AL38rLfvvNQO-5JU", "authDomain": "drift-rival.firebaseapp.com", "projectId": "drift-rival", "appId": "1:332982433318:web:e17d14634923716f3558e7"}; window.DR_SHOP = {"items": {"formula": {"prices": [["USD", 5]], "link": "https://buy.stripe.com/test_eVq9AL2Y7bGQ4xQ3969ws02"}}, "owned": true, "terms": true, "open": true, "test": true, "contact": ""};</script>
+<script>window.DR_PLATFORM = "web"; window.DR_ADS = {"client": "ca-pub-1158056038431632", "everyRaces": 3, "minGapSec": 150, "test": true}; window.DR_ONLINE = {"apiKey": "AIzaSyA-lAVd9D03u0VKrZ9AL38rLfvvNQO-5JU", "authDomain": "drift-rival.firebaseapp.com", "projectId": "drift-rival", "appId": "1:332982433318:web:e17d14634923716f3558e7"}; window.DR_SHOP = {"items": {"formula": {"prices": [["USD", 5]]}}, "owned": true, "terms": true};</script>
 <link rel="canonical" href="https://driftrival.com/">
 <meta name="theme-color" content="#05080d">
 <link rel="icon" href="favicon.png" type="image/png">
@@ -840,7 +840,7 @@ body.touch .seg button { padding: 10px 14px; }
 
 </head>
 <body>
-<noscript><p style="color:#fff;font:16px sans-serif;padding:24px">DriftRival needs JavaScript. <a href="datenschutz.html">Datenschutz</a></p></noscript>
+<noscript><p style="color:#fff;font:16px sans-serif;padding:24px">DriftRival needs JavaScript. <a href="datenschutz.html">Privacy</a></p></noscript>
 <canvas id="gl" aria-label="Game view"></canvas>
 <div id="shade" aria-hidden="true"></div>
 <div id="speedfx" aria-hidden="true"></div>
@@ -886,7 +886,7 @@ body.touch .seg button { padding: 10px 14px; }
       </nav>
     </div>
     <button type="button" class="driver-chip off" id="driverChip" aria-label="Driver and sign-in"><i class="dc-dot" aria-hidden="true"></i><span class="dc-label" id="dcLabel">This device</span><b id="dcName"></b></button>
-    <nav class="legal" aria-label="Legal"><a href="datenschutz.html" target="_blank" rel="noopener">Datenschutz</a><a href="agb.html" target="_blank" rel="noopener" class="terms" hidden>Kaufbedingungen</a><a href="#" class="consent" hidden>Cookie-Einstellungen</a></nav>
+    <nav class="legal" aria-label="Legal"><a href="datenschutz.html" target="_blank" rel="noopener">Privacy</a><a href="agb.html" target="_blank" rel="noopener" class="terms" hidden>Terms</a><a href="#" class="consent" hidden>Cookie settings</a></nav>
     <footer class="hintbar"></footer>
   </section>
 
@@ -1045,7 +1045,7 @@ body.touch .seg button { padding: 10px 14px; }
         <button type="button" class="btn primary" id="shGo"></button>
       </div>
       <p class="ac-msg" id="shMsg" role="status" aria-live="polite"></p>
-      <p class="sh-small" id="shTerms"><a href="agb.html#en" target="_blank" rel="noopener">Purchase terms</a> apply  ·  Taxes included  ·  <a href="datenschutz.html" target="_blank" rel="noopener">Privacy</a><span id="shTest" hidden>Test mode  ·  Card 4242 4242 4242 4242</span></p>
+      <p class="sh-small" id="shTerms"><a href="agb.html" target="_blank" rel="noopener">Purchase terms</a> apply  ·  Taxes included  ·  <a href="datenschutz.html" target="_blank" rel="noopener">Privacy</a><span id="shTest" hidden>Test mode  ·  Card 4242 4242 4242 4242</span></p>
       <p class="sh-small" id="shHelp"></p>
     </div>
     <footer class="hintbar"></footer>
@@ -1539,7 +1539,7 @@ body.touch .seg button { padding: 10px 14px; }
     if (cfg.test) s.setAttribute('data-adbreak-test', 'on');
     s.onerror = () => (A.failed = true);
     document.head.appendChild(s);
-    // "Cookie-Einstellungen" next to Impressum/Datenschutz opens Google's consent message again, so
+    // "Cookie settings" next to Privacy opens Google's consent message again, so
     // visitors can change or withdraw their consent at any time (needs the EU message in AdSense)
     const link = document.querySelector('.legal .consent');
     if (link) {
@@ -2250,15 +2250,22 @@ body.touch .seg button { padding: 10px 14px; }
     },
     // ---- huge maps for top speed
     {
-      id: 'bayshore', name: 'Bayshore Run', place: 'Harbour Expressway', theme: 'bay', difficulty: 2, size: 'huge',
-      time: 'Midnight', surface: 'Asphalt',
-      desc: 'An elevated expressway around the bay at night. Endless straights, fast sweepers and a suspension bridge.',
-      segs: [['S', 1100], ['L', 300, 90], ['S', 400], ['L', 140, 45], ['S', 250], ['R', 160, 45], ['S', 200], ['L', 260, 90],
-        ['S', 900], ['L', 120, 60], ['R', 200, 30], ['S', 300], ['L', 220, 60], ['S', 500], ['L', 350, 90]],
-      adjust: [0, 13], startS: 120, laps: 1, sectors: 4,
-      roadHalf: 10.5, curbW: 1.0, wallOffset: 13.5, wallStyle: 'jersey', gripMul: 1.0, curbs: false, boards: false, grandstand: false, shoulder: 3.0,
-      elev: [[0, 16], [0.06, 24], [0.16, 24], [0.24, 14], [0.4, 9], [0.55, 12], [0.72, 7], [0.88, 10]], seed: 91,
-      medals: { gold: 145.5, silver: 159.5, bronze: 180.0 }, // autopilot reference 138.49 s
+      // The shape nods to a famous grand prix circuit (outline after github.com/bacinger/f1-circuits, MIT licence);
+      // name, scenery and details are our own. path: points in metres, x right, y up, rounded by "smooth" (half metres).
+      id: 'abudhara', name: 'Abu Dhara', place: 'Palm Marina', theme: 'marina', difficulty: 2, size: 'huge',
+      time: 'Dusk', surface: 'Asphalt',
+      desc: 'A grand prix circuit around a yacht marina. Two long straights, a hairpin, and a finale under the glowing hotel.',
+      path: [[0, 0], [225, 28], [250, 38], [265, 58], [268, 85], [230, 250], [210, 280], [185, 300], [115, 320], [75, 345], [42, 380],
+        [30, 410], [30, 445], [55, 560], [65, 605], [60, 670], [28, 915], [18, 943], [-5, 957], [-30, 948], [-48, 925], [-60, 890],
+        [-75, 825], [-265, 255], [-386, -125], [-394, -150], [-384, -170], [-360, -172], [-346, -172], [-330, -182], [-322, -200],
+        [-300, -270], [-275, -330], [-215, -400], [-175, -435], [25, -595], [90, -640], [180, -685], [335, -752], [370, -750],
+        [398, -728], [415, -695], [413, -660], [395, -630], [370, -608], [335, -600], [130, -580], [35, -522], [16, -500], [-6, -412],
+        [-9, -392], [4, -376], [25, -368], [75, -360], [95, -345], [105, -320], [105, -262], [98, -242], [75, -230], [40, -227],
+        [-140, -250], [-185, -247], [-206, -238], [-222, -218], [-280, -112], [-290, -85], [-289, -62], [-278, -46], [-255, -37]],
+      smooth: 18, startS: 0, laps: 1, sectors: 3,
+      roadHalf: 8, curbW: 1.2, wallOffset: 13, wallStyle: 'jersey', gripMul: 1.0, shoulder: 2.0,
+      elev: null, seed: 91,
+      medals: { gold: 162.0, silver: 178.0, bronze: 201.0 }, // autopilot 146.97 s with today's grip
     },
     {
       id: 'saltflats', name: 'Salt Flats', place: 'Verdan Dry Lake', theme: 'salt', difficulty: 1, size: 'huge',
@@ -2360,17 +2367,17 @@ body.touch .seg button { padding: 10px 14px; }
       water: '#6d93b3', smoke: '#ffffff', dust: '#ffffff',
       snow: true,
     },
-    bay: {
-      sky: { top: '#03060f', horizon: '#2b2550', bottom: '#080b16' },
-      fog: { color: '#141a30', near: 160, far: 1500 },
-      sun: { dir: [0.3, 0.62, -0.45], color: '#9fb2ff', intensity: 0.5 },
-      hemi: { sky: '#3b4a85', ground: '#16161f', intensity: 0.5 },
-      exposure: 1.2,
-      ground: ['#23262e', '#272a32', '#21242b', '#2a2d35'], dirt: '#2f2e2c', sand: '#3b3a37', rock: '#3c3f47',
-      asphalt: '#2a2c32', line: '#f0efe8', lanes: 3, runoff: '#33363e', runoff2: '#2e3138',
-      curb: ['#d8312d', '#ecebe6'], wall: ['#d6d4cc', '#b8b6ae'],
-      water: '#0a1426', smoke: '#cfd4de', dust: '#7d7f86',
-      night: true, stars: true,
+    marina: {
+      sky: { top: '#1d2a5c', horizon: '#f0a07a', bottom: '#5a4a62' },
+      fog: { color: '#a98291', near: 220, far: 1700 },
+      sun: { dir: [-0.72, 0.3, 0.3], color: '#ffb48a', intensity: 1.5 },
+      hemi: { sky: '#9fa6dc', ground: '#7a6256', intensity: 1.2 },
+      exposure: 1.08,
+      ground: ['#c9a47c', '#bf9a73', '#d2ae86', '#b8926c'], dirt: '#a98762', sand: '#d8b88f', rock: '#9a7f69',
+      asphalt: '#4c4e57', line: '#f5f4ef', runoff: '#4a7dab', runoff2: '#41719c',
+      curb: ['#d8312d', '#f3f2ee'], wall: ['#f1f2f4', '#3b76ad'],
+      water: '#335f8a', smoke: '#e9e2e4', dust: '#cfae88',
+      night: true,
     },
     salt: {
       sky: { top: '#2a63c4', horizon: '#dde8f2', bottom: '#e6eaee' },
@@ -3089,6 +3096,17 @@ body.touch .seg button { padding: 10px 14px; }
     return { pts, X, Y, A, headings };
   }
 
+  // A circuit given as a closed line of points (def.path) instead of segments, sampled every half metre
+  function walkPath(path) {
+    const pts = [];
+    for (let i = 0; i < path.length; i++) {
+      const a = path[i], b = path[(i + 1) % path.length];
+      const n = Math.max(1, Math.round(Math.hypot(b[0] - a[0], b[1] - a[1]) * 2));
+      for (let k = 0; k < n; k++) pts.push(a[0] + ((b[0] - a[0]) * k) / n, a[1] + ((b[1] - a[1]) * k) / n);
+    }
+    return pts;
+  }
+
   function closeLoop(def) {
     const segs = def.segs.map((s) => s.slice());
     const r = turtle(segs, 2);
@@ -3160,9 +3178,9 @@ body.touch .seg button { padding: 10px 14px; }
       this.laps = def.laps || 1;
       this.sectors = def.sectors || 3;
 
-      const cl = closeLoop(def);
+      const cl = def.path ? { dA: 0, dB: 0, turn: 360 } : closeLoop(def);
       this.closure = cl;
-      const tr = turtle(cl.segs, 0.5);
+      const tr = def.path ? { pts: walkPath(def.path) } : turtle(cl.segs, 0.5);
       let n = tr.pts.length / 2;
       const lx = tr.pts[2 * (n - 1)], ly = tr.pts[2 * (n - 1) + 1];
       if (Math.hypot(lx - tr.pts[0], ly - tr.pts[1]) < 0.4) n -= 1;
@@ -3171,7 +3189,7 @@ body.touch .seg button { padding: 10px 14px; }
         X[i] = tr.pts[2 * i];
         Y[i] = tr.pts[2 * i + 1];
       }
-      for (let p = 0; p < 3; p++) [X, Y] = boxSmooth(X, Y, 7);
+      for (let p = 0; p < 3; p++) [X, Y] = boxSmooth(X, Y, def.smooth || 7);
       const rs = resample(X, Y, 2.0);
       const N = (this.N = rs.N);
       this.L = rs.L;
@@ -5433,7 +5451,7 @@ body.touch .seg button { padding: 10px 14px; }
     stopVoice() {
       const V = this.voice, t = this.ctx.currentTime;
       this.voice = null;
-      if (!V) return;
+      if (!V || V.fresh) return; // loaded too late to be heard: its loops were never started
       for (const p of V.loops) {
         p.g.gain.setTargetAtTime(0, t, 0.02);
         p.s.stop(t + 0.15);
@@ -10118,278 +10136,226 @@ body.touch .seg button { padding: 10px 14px; }
     return p;
   }
 
-  // ------------------------------------------------------------------ Bayshore Run: night expressway over the bay
-  DR.TERRAIN.bay = {
-    noMesh: true,
-    height() {
-      return -4.2;
+  // ------------------------------------------------------------------ Abu Dhara: a grand prix circuit around a marina at dusk
+  // World coordinates: x to the right, z = -Y of the path in data.js.
+  const BASIN = { x0: 146, x1: 640, z0: 34, z1: 540 }; // the marina, open to the sea in the east
+  DR.TERRAIN.marina = {
+    height(x, z, d, ty, ctx, Wo) {
+      const n = ctx.noise;
+      const far = U.smoothstep(170, 620, d);
+      let h = ty - 0.15 + U.smoothstep(Wo + 10, Wo + 60, d) * (n.fbm(x * 0.012, z * 0.012, 2) * 0.5) + far * (7 + n.fbm(x * 0.004, z * 0.004, 3) * 13);
+      const sea = U.smoothstep(560, 640, x + n.fbm(z * 0.004, 3, 2) * 30);
+      h = U.lerp(h, -8, sea);
+      if (x > BASIN.x0 && x < BASIN.x1 && z > BASIN.z0 && z < BASIN.z1) h = -8;
+      return h;
     },
-    color(c) {
-      return c.set('#22252c');
+    color(c, x, y, z, slope, ctx) {
+      const th = ctx.theme, n = ctx.noise;
+      if (y < -1.5) return c.set('#7d6a55');
+      const v = n.n2(x * 0.02, z * 0.02);
+      // watered lawns close to the circuit, desert further out
+      if (ctx.distAt(x, z) < 70 && n.n2(x * 0.011 + 9, z * 0.011) > 0.12) return c.set(v > 0 ? '#5f7f45' : '#577540');
+      return c.set(pick4(th.ground, v)).multiplyScalar(0.96 + n.n2(x * 0.15, z * 0.15) * 0.04);
     },
   };
 
-  S.bay = function (ctx) {
-    const T = ctx.track, b = T.bounds, Wo = T.wallOffset, r = ctx.rng, root = ctx.root, th = ctx.theme, W2 = ctx.world;
-    const WATER = -6, LAND = -4.2;
+  S.marina = function (ctx) {
+    const T = ctx.track, b = T.bounds, Wo = T.wallOffset, r = ctx.rng, root = ctx.root, th = ctx.theme, dens = ctx.density;
+    const WATER = -1.7, at = (x, z) => T.nearestCoarse(x, z);
     addWater(ctx, WATER, th.water, 9000);
-    const nz = U.makeNoise((ctx.def.seed || 1) + 5);
+    const add = (geos, mat, cast) => {
+      const m = new THREE.Mesh(W.merge(geos), mat);
+      m.castShadow = !!cast;
+      m.receiveShadow = true;
+      root.add(m);
+      return m;
+    };
+    const box = (w, h, d, x, y, z, color, yaw) => W.bake(new THREE.BoxGeometry(w, h, d), { pos: [x, y, z], rot: [0, yaw || 0, 0], color });
 
-    // ---- the suspension bridge carries the start straight
-    const bridge = { s0: 150, t1: 330, t2: 830, s1: 1010 };
-    const onBridge = (s) => s > bridge.s0 - 20 && s < bridge.s1 + 20;
-
-    // ---- deck: a box girder under the carriageway
-    const deckW = Wo + 1.4;
-    const deckMat = new THREE.MeshStandardMaterial({ color: 0x7d8087, roughness: 0.92, side: THREE.DoubleSide });
-    W2.ribbon(deckW, deckW, -0.03, -1.7, 8, deckMat);
-    W2.ribbon(-deckW, -deckW, -0.03, -1.7, 8, deckMat);
-    W2.ribbon(deckW, -deckW, -1.7, -1.7, 8, deckMat);
-    // glowing reflector line on the deck edge
-    const edgeMat = new THREE.MeshBasicMaterial({ color: 0x8fb0ff, transparent: true, opacity: 0.55 });
-    W2.ribbon(deckW + 0.02, deckW + 0.02, -0.25, -0.36, 8, edgeMat);
-    W2.ribbon(-deckW - 0.02, -deckW - 0.02, -0.25, -0.36, 8, edgeMat);
-
-    // ---- piers
-    const piers = [], heads = [];
-    for (let s = 18; s < T.L; s += 38) {
-      if (s > bridge.t1 + 25 && s < bridge.t2 - 25) continue; // the main span hangs from the cables
-      const p = T.poseAt(s, 0);
-      const top = p.y - 1.7;
-      const h = top - WATER;
-      if (h < 2) continue;
-      piers.push({ x: p.x, y: WATER + h / 2, z: p.z, ry: p.yaw, sy: h });
-      heads.push({ x: p.x, y: top - 0.7, z: p.z, ry: p.yaw });
+    // ---- quay: a pale promenade around the basin with a lit edge
+    const { x0, x1, z0, z1 } = BASIN, qw = 15;
+    const quay = [], edge = [];
+    quay.push(box(qw, 8, z1 - z0 + qw * 2, x0, -3.95, (z0 + z1) / 2, '#b9ab98'));
+    for (const z of [z0, z1]) {
+      quay.push(box(x1 - x0 - 60, 8, qw, (x0 + x1 - 60) / 2, -3.94, z, '#b9ab98'));
+      edge.push(box(x1 - x0 - 75, 0.14, 0.2, (x0 + x1 - 60) / 2, -0.2, z + (z === z0 ? 1 : -1) * (qw / 2 + 0.05)));
     }
-    const pierMat = W.mat({ color: 0x80838a, roughness: 0.9, flatShading: false });
-    root.add(W.instanced(new THREE.BoxGeometry(2.6, 1, 3.4), pierMat, piers, { cast: true }));
-    root.add(W.instanced(new THREE.BoxGeometry(deckW * 1.5, 1.4, 2.6), pierMat, heads, { cast: true }));
-
-    // ---- towers, main cables and hangers of the bridge
-    const towerGeos = [];
-    const deckYAt = (s) => T.poseAt(s, 0).y;
-    const tops = [];
-    for (const st of [bridge.t1, bridge.t2]) {
-      const p = T.poseAt(st, 0);
-      const H = p.y + 72;
-      for (const sd of [-1, 1]) {
-        const q = T.poseAt(st, sd * (Wo + 3.5));
-        towerGeos.push(W.bake(new THREE.BoxGeometry(3.4, H - WATER, 4.4), { pos: [q.x, (H + WATER) / 2, q.z], rot: [0, p.yaw, 0], color: '#c43c32' }));
-        tops.push({ x: q.x, y: H, z: q.z });
-      }
-      for (const yy of [p.y - 3, p.y + 34, p.y + 68]) {
-        towerGeos.push(W.bake(new THREE.BoxGeometry((Wo + 3.5) * 2 + 3, 3.2, 3.2), { pos: [p.x, yy, p.z], rot: [0, p.yaw, 0], color: '#b8362d' }));
-      }
-    }
-    const cable = [];
-    const hangers = [];
-    const lights = [];
-    for (const sd of [-1, 1]) {
-      const off = sd * (Wo + 3.5);
-      const pts = [];
-      for (let s = bridge.s0; s <= bridge.s1; s += 10) {
-        const p = T.poseAt(s, off);
-        const deck = deckYAt(s);
-        let y;
-        if (s < bridge.t1) y = deck + 2 + (70 * (s - bridge.s0)) / (bridge.t1 - bridge.s0);
-        else if (s > bridge.t2) y = deck + 2 + (70 * (bridge.s1 - s)) / (bridge.s1 - bridge.t2);
-        else {
-          const u = (s - bridge.t1) / (bridge.t2 - bridge.t1);
-          y = deck + 8 + 64 * Math.pow(2 * u - 1, 2);
+    edge.push(box(0.2, 0.14, z1 - z0 - qw, x0 + qw / 2 + 0.05, -0.2, (z0 + z1) / 2));
+    // ---- piers with moored yachts
+    const yachts = [], cabins = [];
+    for (let z = z0 + 48; z < z1 - 30; z += 58) {
+      if (Math.abs(z - 292) < 62) continue; // the hotel stands here
+      quay.push(box(128, 0.5, 3.2, x0 + qw / 2 + 64, -0.75, z, '#a08b70'));
+      for (let x = x0 + 26; x < x0 + 134; x += 15) {
+        for (const sd of [-1, 1]) {
+          if (r() < 0.24) continue;
+          const s = 0.75 + r() * 0.75;
+          const y = { x: x + r() * 2, y: WATER, z: z + sd * (3 + 8.2 * s), ry: sd > 0 ? 0 : Math.PI, s };
+          yachts.push(y);
+          cabins.push({ x: y.x, y: WATER + 4.6 * s, z: y.z });
         }
-        pts.push([p.x, y, p.z]);
-        if (s > bridge.s0 + 5 && s < bridge.s1 - 5 && Math.round(s) % 20 === 10) {
-          const e = T.poseAt(s, sd * (Wo + 1.0));
-          hangers.push(beam([e.x, deck + 0.8, e.z], [p.x, y, p.z], 0.12, 0.12, '#d0d4da'));
-        }
-        if (Math.round(s) % 20 === 0) lights.push({ x: p.x, y: y + 0.6, z: p.z });
       }
-      for (let i = 0; i < pts.length - 1; i++) cable.push(beam(pts[i], pts[i + 1], 0.7, 0.7, '#c43c32'));
     }
-    const bridgeMesh = new THREE.Mesh(W.merge(towerGeos.concat(cable, hangers)), W.vmat({ roughness: 0.6, flatShading: false }));
-    bridgeMesh.castShadow = true;
-    root.add(bridgeMesh);
-    glowPoints(ctx, lights, 0xfff0d0, 3.2, 0.95);
-    glowPoints(ctx, tops.map((t) => ({ x: t.x, y: t.y + 2, z: t.z })), 0xff3030, 7, 1);
-    ctx.zones.push({ x: T.poseAt((bridge.t1 + bridge.t2) / 2, 0).x, z: T.poseAt((bridge.t1 + bridge.t2) / 2, 0).z, r: 1 });
-
-    // ---- street lights with moving light pools
-    const lampGeo = W.merge([
-      W.bake(new THREE.CylinderGeometry(0.14, 0.2, 10, 6), { pos: [0, 5, 0], color: '#5b616b' }),
-      W.bake(new THREE.BoxGeometry(0.16, 0.16, 3.2), { pos: [0, 10, 1.5], color: '#5b616b' }),
-      W.bake(new THREE.BoxGeometry(0.7, 0.24, 1.1), { pos: [0, 9.9, 3.0], color: '#2b2f36' }),
+    add(quay, W.vmat({ roughness: 0.95 }), false);
+    add(edge, new THREE.MeshBasicMaterial({ color: 0xffd9a0 }), false);
+    const hull = new THREE.CylinderGeometry(2.3, 1.5, 2.2, 4, 1);
+    hull.rotateY(Math.PI / 4);
+    const yacht = W.merge([
+      W.bake(hull, { pos: [0, 0.7, 0], scale: [1, 1, 4.4], color: '#f4f6f8' }),
+      W.bake(new THREE.BoxGeometry(2.7, 1.2, 8.5), { pos: [0, 2.4, -1], color: '#26303c' }),
+      W.bake(new THREE.BoxGeometry(2.9, 0.25, 9.4), { pos: [0, 3.1, -1], color: '#ffffff' }),
+      W.bake(new THREE.BoxGeometry(2.1, 1.0, 4.4), { pos: [0, 3.7, -1.6], color: '#26303c' }),
+      W.bake(new THREE.BoxGeometry(2.4, 0.2, 5.2), { pos: [0, 4.3, -1.6], color: '#ffffff' }),
+      W.bake(new THREE.BoxGeometry(0.1, 2.2, 0.1), { pos: [0, 5.4, -2.6], color: '#d8dde3' }),
     ]);
-    const lamps = [], bulbs = [], pools = [];
+    root.add(W.instanced(yacht, W.vmat({ roughness: 0.45 }), yachts, { cast: false }));
+    glowPoints(ctx, cabins, 0xffe2b0, 4.5, 0.75);
+
+    // ---- the hotel: two oval towers on both sides of the track, joined by a bridge under a glowing shell
+    const HZ = 292, HX = 103; // the track runs north-south here
+    const white = [], glass = [];
+    const tower = (x, z, rx, rz, floors) => {
+      for (let k = 0; k <= floors; k++) {
+        white.push(W.bake(new THREE.CylinderGeometry(1, 1, 0.9, 28), { pos: [x, k * 3.7 + 0.3, z], scale: [rx, 1, rz], color: '#eef1f4' }));
+        if (k < floors) glass.push(W.bake(new THREE.CylinderGeometry(0.95, 0.95, 2.9, 28), { pos: [x, k * 3.7 + 2.2, z], scale: [rx, 1, rz] }));
+      }
+    };
+    tower(34, HZ, 33, 19, 7);
+    tower(176, HZ, 40, 19, 7);
+    white.push(box(72, 0.8, 11, 102, 12.2, HZ, '#eef1f4'), box(72, 0.8, 11, 102, 17.0, HZ, '#eef1f4'));
+    glass.push(W.bake(new THREE.BoxGeometry(72, 4.2, 9.6), { pos: [102, 14.6, HZ] }));
+    white.push(box(96, 7.5, 54, 182, -4.2, HZ, '#c9bda9')); // platform in the water
+    add(white, W.vmat({ roughness: 0.7, flatShading: false }), true);
+    const winTex = W.canvasTex(256, 64, (g, w, h) => {
+      const rr = U.rng(31);
+      g.fillStyle = '#1b2432';
+      g.fillRect(0, 0, w, h);
+      for (let x = 0; x < w; x += 8) {
+        g.fillStyle = rr() < 0.62 ? 'rgba(255,214,150,' + (0.55 + rr() * 0.45) + ')' : '#2c3a4e';
+        g.fillRect(x + 1, 4, 6, h - 8);
+      }
+    });
+    add(glass, new THREE.MeshStandardMaterial({ map: winTex, emissive: 0xffffff, emissiveMap: winTex, emissiveIntensity: 0.6, roughness: 0.25, metalness: 0.2 }), false);
+    const net = [], joints = [];
+    const NU = 34, NV = 12, RX = 122, RY = 37, RZ = 43;
+    const P = (i, j) => {
+      const u = -1 + (2 * i) / NU, a = (Math.PI * j) / NV; // along x, then over the top
+      const k = Math.sqrt(Math.max(0, 1 - u * u * 0.94));
+      return [HX + 2 + u * RX, Math.sin(a) * RY * k + 1.5 * Math.sin(u * 7) * k, HZ + Math.cos(a) * RZ * k];
+    };
+    const LOW = 13; // nothing of the shell comes lower than this, the cars drive below it
+    for (let i = 0; i < NU; i++) {
+      for (let j = 0; j < NV; j++) {
+        const q = (i + j) % 2 ? [P(i, j), P(i + 1, j + 1)] : [P(i + 1, j), P(i, j + 1)];
+        if (q[0][1] < LOW || q[1][1] < LOW) continue;
+        net.push(beam(q[0], q[1], 0.42, 0.42));
+        joints.push({ x: q[0][0], y: q[0][1], z: q[0][2] });
+      }
+    }
+    const netMat = new THREE.MeshBasicMaterial({ color: 0x8a6bff, fog: false });
+    add(net, netMat, false);
+    const netGlow = glowPoints(ctx, joints, 0x8a6bff, 6.5, 0.8);
+    const tints = [0x7a5cff, 0x2f8dff, 0x23d3c5, 0xff4fa0].map((h) => new THREE.Color(h));
+    ctx.world.updaters.push((dt, t) => {
+      const f = (t * 0.12) % tints.length, i = Math.floor(f);
+      netMat.color.copy(tints[i]).lerp(tints[(i + 1) % tints.length], U.smoothstep(0.35, 1, f - i));
+      netGlow.material.color.copy(netMat.color);
+    });
+    ctx.zones.push({ x: 34, z: HZ, r: 42 }, { x: 176, z: HZ, r: 60 }, { x: HX, z: HZ, r: 30 });
+
+    // ---- pit building on the infield side of the start straight, as long as the road stays straight
+    const pit = [], pitGlass = [], PB = Wo + 13;
+    for (let s = -150; s < 130; s += 10) {
+      const p = T.poseAt(s + 5, PB);
+      if (at(p.x, p.z).d < PB - 1.5) continue;
+      pit.push(box(13, 4.2, 10.2, p.x, p.y + 2, p.z, '#d9dde2', p.yaw), box(15.5, 0.5, 10.2, p.x, p.y + 8.2, p.z, '#f3f5f7', p.yaw));
+      pitGlass.push(W.bake(new THREE.BoxGeometry(11, 3.8, 10.2), { pos: [p.x, p.y + 6.1, p.z], rot: [0, p.yaw, 0] }));
+      const door = T.poseAt(s + 5, PB - 6.55);
+      pit.push(box(0.12, 3, 7.6, door.x, door.y + 1.6, door.z, (s / 10) % 2 ? '#2c6fb4' : '#26303c', door.yaw));
+      ctx.zones.push({ x: p.x, z: p.z, r: 13 });
+    }
+    if (pit.length) {
+      add(pit, W.vmat({ roughness: 0.8 }), true);
+      add(pitGlass, new THREE.MeshStandardMaterial({ map: winTex, emissive: 0xffffff, emissiveMap: winTex, emissiveIntensity: 0.5, roughness: 0.25 }), false);
+      // control tower at the end of the pits
+      const p = T.poseAt(-168, PB);
+      if (at(p.x, p.z).d > PB - 1.5) {
+        add([box(8, 30, 8, p.x, p.y + 15, p.z, '#e8ebef', p.yaw), box(13, 4.5, 13, p.x, p.y + 28, p.z, '#26303c', p.yaw), box(14.5, 0.6, 14.5, p.x, p.y + 30.6, p.z, '#f3f5f7', p.yaw)], W.vmat({ roughness: 0.6 }), true);
+        ctx.zones.push({ x: p.x, z: p.z, r: 14 });
+      }
+    }
+
+    // ---- more grandstands where the crowd sits on the real thing: hairpin, chicane, along the back straight
+    const stand = (s, side, len) => {
+      for (let q = s; q <= s + len; q += 5) {
+        const p = T.poseAt(q, side * (Wo + 11));
+        if (at(p.x, p.z).d < Wo + 8 || Math.abs(T.kappaS[T.poseAt(q, 0).i]) > 1 / 140) return;
+      }
+      ctx.world.buildGrandstand(ctx, side, s, len);
+    };
+    const sOf = (x, y) => at(x, -y).i * T.ds;
+    stand(sOf(48, 760), -1, 44);
+    stand(sOf(-90, 780), -1, 44);
+    stand(sOf(-100, 750), 1, 36);
+    stand(sOf(-345, 0), -1, 48);
+    stand(sOf(-330, 50), 1, 36);
+    stand(sOf(-80, -511), -1, 44);
+
+    // ---- floodlights: the whole circuit is lit
+    const mast = W.merge([
+      W.bake(new THREE.CylinderGeometry(0.16, 0.26, 15, 6), { pos: [0, 7.5, 0], color: '#8b929c' }),
+      W.bake(new THREE.BoxGeometry(3.6, 0.9, 0.3), { pos: [0, 15, 0.3], rot: [0.5, 0, 0], color: '#2b2f36' }),
+    ]);
+    const masts = [], bulbs = [], pools = [];
     let flip = 1;
-    for (let s = 10; s < T.L; s += 30) {
-      if (onBridge(s)) continue;
+    for (let s = 14; s < T.L; s += 36) {
       flip = -flip;
-      const p = T.poseAt(s, flip * (Wo + 0.3));
+      const p = T.poseAt(s, flip * (Wo + 2.2));
+      if (Math.abs(p.x - HX) < 45 && Math.abs(p.z - HZ) < 45) continue;
+      if (at(p.x, p.z).d < Wo + 1.5) continue;
       const yaw = p.yaw + (flip > 0 ? -Math.PI / 2 : Math.PI / 2);
-      lamps.push({ x: p.x, y: p.y + 0.8, z: p.z, ry: yaw });
-      const hx = p.x + Math.sin(yaw) * 3.0, hz = p.z + Math.cos(yaw) * 3.0;
-      bulbs.push({ x: hx, y: p.y + 10.5, z: hz });
-      const q = T.query(hx, hz, -1, {});
-      pools.push({ x: hx, y: q.y + 0.03, z: hz, rx: -Math.PI / 2 });
-      ctx.world.lampSpots.push({ x: hx, y: p.y + 10, z: hz, color: 0xffc27a });
+      masts.push({ x: p.x, y: p.y - 0.1, z: p.z, ry: yaw });
+      bulbs.push({ x: p.x + Math.sin(yaw) * 0.7, y: p.y + 14.9, z: p.z + Math.cos(yaw) * 0.7 });
+      const q = T.poseAt(s, flip * 3);
+      pools.push({ x: q.x, y: q.y + 0.03, z: q.z, rx: -Math.PI / 2 });
+      ctx.world.lampSpots.push({ x: q.x, y: q.y + 11, z: q.z, color: 0xfff1dc, k: 0.5 });
     }
-    // on the bridge: light from the cable lamps
-    for (let s = bridge.s0 + 20; s < bridge.s1; s += 40) {
-      for (const sd of [-1, 1]) {
-        const p = T.poseAt(s, sd * (Wo - 2));
-        ctx.world.lampSpots.push({ x: p.x, y: p.y + 9, z: p.z, color: 0xfff0d0, k: 0.4 });
-      }
-    }
-    root.add(W.instanced(lampGeo, W.vmat({ roughness: 0.5 }), lamps, { cast: false }));
-    glowPoints(ctx, bulbs, 0xffc27a, 4.2, 1);
-    const poolMat = new THREE.MeshBasicMaterial({ map: W.glowTexture(), color: 0xffb36b, transparent: true, opacity: 0.3, blending: THREE.AdditiveBlending, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -3, polygonOffsetUnits: -3 });
-    const poolMesh = W.instanced(new THREE.PlaneGeometry(19, 19), poolMat, pools, {});
-    poolMesh.renderOrder = 2;
-    root.add(poolMesh);
+    root.add(W.instanced(mast, W.vmat({ roughness: 0.5 }), masts, { cast: false }));
+    glowPoints(ctx, bulbs, 0xfff4e0, 6.5, 1);
+    const pool = W.instanced(new THREE.PlaneGeometry(26, 26), new THREE.MeshBasicMaterial({ map: W.glowTexture(), color: 0xfff0d8, transparent: true, opacity: 0.13, blending: THREE.AdditiveBlending, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -3, polygonOffsetUnits: -3 }), pools, {});
+    pool.renderOrder = 2;
+    root.add(pool);
 
-    // ---- overhead signs
-    const signs = ['CENTRAL  ·  EXIT 4', 'AIRPORT  ·  NEXT RIGHT', 'HARBOUR BRIDGE', 'WEST PIER  ·  2 KM', 'CITY RING  ·  EXIT 7'];
-    let si = 0;
-    for (let s = 1300; s < T.L - 200; s += 1050) {
-      let straight = true;
-      const i0 = Math.floor(s / T.ds);
-      for (let k = -8; k <= 8; k++) if (Math.abs(T.kappaS[(i0 + k + T.N) % T.N]) > 1 / 300) straight = false;
-      if (!straight) continue;
-      const p = T.poseAt(s, 0);
-      const span = Wo + 0.9;
-      const g = new THREE.Group();
-      g.position.set(p.x, p.y, p.z);
-      g.rotation.y = p.yaw;
-      const steel = W.mat({ color: 0x6b717b, roughness: 0.5, metalness: 0.4, flatShading: false });
-      for (const sx of [-1, 1]) {
-        const leg = new THREE.Mesh(new THREE.BoxGeometry(0.5, 8.4, 0.5), steel);
-        leg.position.set(sx * span, 4.2, 0);
-        g.add(leg);
-      }
-      const truss = new THREE.Mesh(new THREE.BoxGeometry(span * 2 + 0.5, 0.6, 0.8), steel);
-      truss.position.set(0, 8.1, 0);
-      g.add(truss);
-      const tex = W.textTexture(signs[si++ % signs.length], { bg: '#0b6a3c', fg: '#ffffff', w: 1024, h: 200, font: '700 92px "Saira", sans-serif' });
-      const face = new THREE.MeshStandardMaterial({ map: tex, emissive: 0xffffff, emissiveMap: tex, emissiveIntensity: 0.55, roughness: 0.6 });
-      const back = W.mat({ color: 0x1d2a24, flatShading: false });
-      const board = new THREE.Mesh(new THREE.BoxGeometry(10, 2.0, 0.15), [back, back, back, back, back, face]);
-      // the -z face looks at oncoming traffic
-      board.position.set(-span * 0.35, 6.6, -0.2);
-      g.add(board);
-      root.add(g);
-    }
+    // ---- palms along the track and on the promenade
+    const palms = besideTrack(ctx, Math.round(300 * dens), Wo + 6, Wo + 46, (x, z) => ctx.heightAt(x, z) > -0.8 && !(x > x0 - 12 && z > z0 - 12 && z < z1 + 12));
+    for (let z = z0 + 10; z < z1; z += 17) if (Math.abs(z - HZ) > 34) palms.push({ x: x0 - 3, y: 0, z });
+    root.add(W.instanced(G.palm(), W.vmat({ roughness: 0.9 }), palms.map((p) => ({ x: p.x, y: p.y - 0.1, z: p.z, ry: r() * 6.28, s: 0.9 + r() * 0.5 })), { cast: true }));
 
-    // ---- city districts around the bay, with lit windows
+    // ---- resort buildings inland and the skyline across the water
     const city = cityBuilder(ctx, 'night');
-    const ext = Math.max(b.maxX - b.minX, b.maxZ - b.minZ);
-    const bridgeMid = T.poseAt((bridge.t1 + bridge.t2) / 2, 0);
-    const cx = b.cx, cz = b.cz;
-    const slabs = [];
-    const cell = 34;
-    const reach = 420;
-    for (let x = b.minX - reach; x <= b.maxX + reach; x += cell) {
-      for (let z = b.minZ - reach; z <= b.maxZ + reach; z += cell) {
-        const px = x + (r() - 0.5) * 8, pz = z + (r() - 0.5) * 8;
-        const land = nz.fbm(px * 0.0022, pz * 0.0022, 3);
-        if (land < -0.12) continue;
-        if (Math.hypot(px - bridgeMid.x, pz - bridgeMid.z) < 420) continue; // open water under the bridge
-        const d = T.nearestCoarse(px, pz).d;
-        if (d < Wo + 26) continue;
-        slabs.push({ x: px, y: LAND - 0.9, z: pz, sx: cell + 1, sy: 2, sz: cell + 1 });
-        if (r() < 0.18) continue; // plazas
-        const core = 1 - U.smoothstep(ext * 0.2, ext * 0.75 + reach, Math.hypot(px - cx, pz - cz));
-        let h = 14 + r() * 26 + core * core * r() * 140;
-        if (d < Wo + 60) h = Math.min(h, 40 + r() * 20);
-        const w = 14 + r() * 12, dd = 14 + r() * 12;
-        const roll = r();
-        const style = h > 58 ? 'glass' : roll < 0.45 ? 'office' : roll < 0.72 ? 'brick' : 'stone';
-        city.building(px, LAND, pz, w, dd, h, 0, style, { shop: d < Wo + 140 && r() < 0.65 });
-      }
+    for (const p of scatter(ctx, Math.round(46 * dens) + 10, { minD: 95, maxD: 330, filter: (x, z) => ctx.heightAt(x, z) > -0.6 && x < x0 - 60 })) {
+      city.building(p.x, p.y - 1, p.z, 18 + r() * 16, 14 + r() * 10, 10 + r() * 24, Math.round(r() * 2) * 0.5, r() < 0.6 ? 'stone' : 'office', { setback: false });
     }
     city.finish();
-    if (slabs.length) root.add(W.instanced(new THREE.BoxGeometry(1, 1, 1), W.mat({ color: 0x24272e, roughness: 0.95 }), slabs, { receive: true }));
-
-    // ---- a Ferris wheel on the waterfront
-    const fw = scatter(ctx, 1, { minD: Wo + 70, maxD: 260, filter: (x, z) => Math.hypot(x - bridgeMid.x, z - bridgeMid.z) > 500 })[0];
-    if (fw) {
-      const R = 38, hub = LAND + R + 6;
-      const grp = new THREE.Group();
-      grp.position.set(fw.x, hub, fw.z);
-      grp.rotation.y = Math.atan2(cx - fw.x, cz - fw.z) + Math.PI / 2;
-      const steel = W.mat({ color: 0xdfe3ea, roughness: 0.4, metalness: 0.5, flatShading: false });
-      const wheel = new THREE.Group();
-      grp.add(wheel);
-      wheel.add(new THREE.Mesh(new THREE.TorusGeometry(R, 0.5, 6, 64), steel));
-      wheel.add(new THREE.Mesh(new THREE.TorusGeometry(R * 0.96, 0.3, 6, 64), steel));
-      const spokes = [];
-      const wlights = [];
-      for (let k = 0; k < 24; k++) {
-        const a = (k / 24) * Math.PI * 2;
-        spokes.push(beam([0, 0, 0], [Math.cos(a) * R, Math.sin(a) * R, 0], 0.25, 0.25));
-      }
-      wheel.add(new THREE.Mesh(W.merge(spokes), steel));
-      const cols = [0xff4d6d, 0x4dd2ff, 0xffd34d, 0x8dff6a];
-      for (let k = 0; k < 96; k++) {
-        const a = (k / 96) * Math.PI * 2;
-        wlights.push({ x: Math.cos(a) * R, y: Math.sin(a) * R, z: 0, c: cols[k % 4] });
-      }
-      const lp = new Float32Array(wlights.length * 3), lc = new Float32Array(wlights.length * 3);
-      const tc = new THREE.Color();
-      wlights.forEach((l, i) => {
-        lp.set([l.x, l.y, l.z], i * 3);
-        tc.setHex(l.c);
-        lc.set([tc.r, tc.g, tc.b], i * 3);
-      });
-      const lg = new THREE.BufferGeometry();
-      lg.setAttribute('position', new THREE.BufferAttribute(lp, 3));
-      lg.setAttribute('color', new THREE.BufferAttribute(lc, 3));
-      const lm = new THREE.PointsMaterial({ size: 2.6, map: W.glowTexture(), vertexColors: true, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, fog: false });
-      wheel.add(new THREE.Points(lg, lm));
-      const gond = [];
-      for (let k = 0; k < 16; k++) {
-        const a = (k / 16) * Math.PI * 2;
-        const gm = new THREE.Mesh(new THREE.BoxGeometry(2.4, 2.6, 2.4), W.mat({ color: new THREE.Color(cols[k % 4]).multiplyScalar(0.8), roughness: 0.5 }));
-        gm.position.set(Math.cos(a) * R, Math.sin(a) * R - 1.6, 0);
-        wheel.add(gm);
-        gond.push(gm);
-      }
-      for (const sx of [-1, 1]) {
-        grp.add(new THREE.Mesh(beam([0, 0, sx * 0.5], [R * 0.55, -R - 6, sx * 6], 0.8, 0.8), steel));
-        grp.add(new THREE.Mesh(beam([0, 0, sx * 0.5], [-R * 0.55, -R - 6, sx * 6], 0.8, 0.8), steel));
-      }
-      root.add(grp);
-      ctx.world.updaters.push((dt) => {
-        wheel.rotation.z += dt * 0.06;
-        for (const g of gond) g.rotation.z = -wheel.rotation.z;
-      });
-    }
-
-    // ---- distant skyline and hills
-    const sky = [];
-    const R0 = ringR(ctx, 1500);
-    for (let i = 0; i < 160; i++) {
-      const a = r() * Math.PI * 2;
-      const dist = R0 * (0.8 + r() * 0.35);
-      const h = 30 + Math.pow(r(), 2) * 180;
-      sky.push({ x: cx + Math.cos(a) * dist, y: LAND + h / 2, z: cz + Math.sin(a) * dist, ry: r() * 3, sx: 22 + r() * 34, sy: h, sz: 22 + r() * 34 });
+    const sky = [], R0 = ringR(ctx, 1250);
+    for (let i = 0; i < 90; i++) {
+      const a = (r() + r() - 1) * 0.85 + 0.15, dist = R0 * (0.86 + r() * 0.3);
+      const h = 40 + Math.pow(r(), 2) * 250 * (1 - Math.abs(a) * 0.5);
+      sky.push({ x: b.cx + Math.cos(a) * dist, y: h / 2 - 3, z: b.cz + Math.sin(a) * dist, ry: r() * 3, sx: 20 + r() * 26, sy: h, sz: 20 + r() * 26 });
     }
     const skyTex = W.canvasTex(64, 256, (g, w, h) => {
-      g.fillStyle = '#0c1222';
+      g.fillStyle = '#2b2f4c';
       g.fillRect(0, 0, w, h);
       const rr = U.rng(14);
       for (let y = 4; y < h; y += 7) for (let x = 3; x < w; x += 7) {
-        if (rr() < 0.3) {
-          g.fillStyle = rr() < 0.75 ? '#ffcf86' : '#9cc9ff';
-          g.fillRect(x, y, 3, 3);
-        }
+        if (rr() > 0.34) continue;
+        g.fillStyle = rr() < 0.75 ? '#ffd79a' : '#b9d6ff';
+        g.fillRect(x, y, 3, 3);
       }
     });
-    root.add(W.instanced(new THREE.BoxGeometry(1, 1, 1), new THREE.MeshBasicMaterial({ map: skyTex, fog: false, color: 0x8899bb }), sky, { cast: false }));
-    addRing(ctx, { radius: ringR(ctx, 2000), hMin: 90, hMax: 260, base: '#080d1a', top: '#121a30', haze: 0.12, freq: 2.8, seed: 18 });
-    // aircraft warning lights blinking on the tallest towers
-    const blink = glowPoints(ctx, sky.filter((s) => s.sy > 140).map((s) => ({ x: s.x, y: s.y + s.sy / 2 + 3, z: s.z })), 0xff3030, 9, 1);
-    if (blink) ctx.world.updaters.push((dt, t) => (blink.material.opacity = 0.25 + 0.75 * (Math.sin(t * 3) > 0.6 ? 1 : 0)));
-    void LAND;
+    root.add(W.instanced(new THREE.BoxGeometry(1, 1, 1), new THREE.MeshBasicMaterial({ map: skyTex, fog: false, color: 0xb0a6c0 }), sky, { cast: false }));
+    const east = (a) => 1 - 0.92 * towards(a, 0, 1.3);
+    addRing(ctx, { radius: ringR(ctx, 1900), hMin: 50, hMax: 130, base: '#7b5f66', top: '#6a5468', haze: 0.45, freq: 2.2, seed: 18, scaleFn: east });
   };
 
   // ------------------------------------------------------------------ Salt Flats: a course on a dry lake
